@@ -65,7 +65,6 @@ fun ReportsScreen(
     )
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ReportsContent(
     state: ReportsState,
@@ -418,7 +417,6 @@ private fun StudentReportCard(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun SessionDetailCard(
     date: String,
